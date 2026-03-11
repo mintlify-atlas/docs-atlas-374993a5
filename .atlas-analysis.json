@@ -1,0 +1,100 @@
+{
+  "projectType": "framework",
+  "projectName": "PHP-Gamer",
+  "projectDescription": "A PHP 8.1 framework combining Swoole and Laminas for building real-time game servers and WebSocket applications",
+  "theme": "aspen",
+  "primaryColor": "#8b5cf6",
+  "lightColor": "#a78bfa",
+  "darkColor": "#6d28d9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "architecture",
+              "websocket-server",
+              "request-handling",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "creating-controllers",
+              "websocket-events",
+              "configuration",
+              "docker-setup"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "jwt-authentication",
+              "redis-integration",
+              "connection-management"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Controllers",
+            "pages": [
+              "api/api-controller",
+              "api/index-controller"
+            ]
+          },
+          {
+            "group": "WebSocket",
+            "pages": [
+              "api/websocket-events",
+              "api/connections",
+              "api/message-handling"
+            ]
+          },
+          {
+            "group": "Request & Response",
+            "pages": [
+              "api/control-request",
+              "api/parameters",
+              "api/response-format"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-time WebSocket server with Swoole",
+    "Laminas MVC framework integration",
+    "JWT-based authentication system",
+    "Docker containerization with PHP 8.1",
+    "Redis support for caching and sessions",
+    "Modular architecture for game development"
+  ],
+  "publicApiSurface": [
+    "Application\\Controller\\ApiController",
+    "Application\\Controller\\IndexController",
+    "Application\\Request\\ControlRequest",
+    "Application\\Request\\Parameters",
+    "Application\\WebSocket\\Events\\Message",
+    "Application\\WebSocket\\Events\\Open",
+    "Application\\WebSocket\\Events\\Close",
+    "Application\\WebSocket\\Connections",
+    "Application\\Service\\BaseService",
+    "Application\\Jwt\\Payload"
+  ]
+}
